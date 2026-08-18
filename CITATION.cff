@@ -13,6 +13,15 @@ authors:
       Instituto Federal da Bahia, Campus Simões Filho; Programa de
       Pós-Graduação em Difusão do Conhecimento (IFBA/UFBA/UNEB/SENAI CIMATEC)
 license: CC-BY-4.0
+version: v1.0.1
+doi: 10.5281/zenodo.21997098
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21997098
+    description: DOI de conceito, sempre a versão mais recente
+  - type: doi
+    value: 10.5281/zenodo.21997099
+    description: DOI da versão v1.0.1
 date-released: '2026-08-18'
 url: 'https://mestrepv.github.io/snef2027-materiais-complementares/'
 repository-code: 'https://github.com/mestrepv/snef2027-materiais-complementares'

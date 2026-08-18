@@ -1,5 +1,7 @@
 # Materiais complementares
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21997098.svg)](https://doi.org/10.5281/zenodo.21997098)
+
 Artefatos que acompanham o artigo **Modelagem de conceitos de cinemática em simulações
 interativas construídas com inteligência artificial generativa**, submetido ao XXVII
 Simpósio Nacional de Ensino de Física.
@@ -155,8 +157,12 @@ ENSINO DE FÍSICA, 27., 2027, [cidade]. Anais [...]. [local]: [editora], 2027. p
 ```
 SANTOS, Paulo Vicente Moreira dos. Materiais complementares: modelagem de conceitos de
 cinemática em simulações interativas construídas com inteligência artificial generativa.
-2026. Disponível em: https://mestrepv.github.io/snef2027-materiais-complementares/. Acesso em: [data].
+2026. DOI: 10.5281/zenodo.21997098. Disponível em:
+https://mestrepv.github.io/snef2027-materiais-complementares/. Acesso em: [data].
 ```
+
+O repositório está arquivado no Zenodo, com DOI permanente. Cite o DOI de conceito,
+`10.5281/zenodo.21997098`, que aponta sempre para a versão mais recente. O DOI da versão v1.0.1 é `10.5281/zenodo.21997099`.
 
 Os campos entre colchetes são preenchidos depois do aceite e da publicação dos anais.
 O arquivo `CITATION.cff` traz os mesmos dados em formato legível por gerenciadores de
