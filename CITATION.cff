@@ -14,8 +14,8 @@ authors:
       Pós-Graduação em Difusão do Conhecimento (IFBA/UFBA/UNEB/SENAI CIMATEC)
 license: CC-BY-4.0
 date-released: '2026-08-18'
-# Preencher a url depois de criar o repositório no GitHub.
-# url: 'https://github.com/USUARIO/REPOSITORIO'
+url: 'https://mestrepv.github.io/snef2027-materiais-complementares/'
+repository-code: 'https://github.com/mestrepv/snef2027-materiais-complementares'
 abstract: >-
   Três simulações interativas de cinemática especificadas em linguagem natural e
   construídas com inteligência artificial generativa, sem código escrito pelo

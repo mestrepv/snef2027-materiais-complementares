@@ -28,8 +28,8 @@ LICENSE                          Creative Commons Atribuição 4.0 Internacional
 CITATION.cff                     dados de citação lidos pelo GitHub
 ```
 
-Abrir `index.html` é o caminho mais curto para ver tudo. Se o repositório estiver publicado
-com o GitHub Pages, essa mesma página é o endereço a divulgar.
+Abrir `index.html` é o caminho mais curto para ver tudo. Publicada, ela fica em
+https://mestrepv.github.io/snef2027-materiais-complementares/, que é o endereço a divulgar.
 
 ## As três simulações
 
@@ -155,7 +155,7 @@ ENSINO DE FÍSICA, 27., 2027, [cidade]. Anais [...]. [local]: [editora], 2027. p
 ```
 SANTOS, Paulo Vicente Moreira dos. Materiais complementares: modelagem de conceitos de
 cinemática em simulações interativas construídas com inteligência artificial generativa.
-2026. Disponível em: [url do repositório]. Acesso em: [data].
+2026. Disponível em: https://mestrepv.github.io/snef2027-materiais-complementares/. Acesso em: [data].
 ```
 
 Os campos entre colchetes são preenchidos depois do aceite e da publicação dos anais.

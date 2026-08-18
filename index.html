@@ -22,7 +22,12 @@
   h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 .5rem; }
   h2 { font-size: 1.15rem; margin: 2.5rem 0 .25rem; }
   p  { margin: .6rem 0; }
-  .sub { color: var(--suave); margin: 0 0 2rem; }
+  .sub { color: var(--suave); margin: 0 0 1.1rem; }
+  .repo { margin: 0 0 2.2rem; }
+  .repo a { display: inline-block; padding: .5rem .95rem; border: 1px solid var(--linha);
+    border-radius: 999px; text-decoration: none; font-weight: 600; font-size: .92rem;
+    background: var(--caixa); }
+  .repo a:hover { border-color: var(--destaque); background: #fff; }
   a { color: var(--destaque); }
   ul { list-style: none; padding: 0; margin: 1rem 0 0; }
   li {
@@ -46,6 +51,8 @@
 
 <h1>Modelagem de conceitos de cinemática em simulações interativas construídas com inteligência artificial generativa</h1>
 <p class="sub">Materiais complementares do artigo submetido ao XXVII Simpósio Nacional de Ensino de Física.</p>
+
+<p class="repo"><a href="https://github.com/mestrepv/snef2027-materiais-complementares">Código-fonte no GitHub →</a></p>
 
 <p>Três simulações de cinemática foram especificadas em linguagem natural e construídas com
 inteligência artificial generativa, sem que o professor escrevesse uma linha de código. Estão
@@ -103,12 +110,12 @@ anterior.</p>
 
 <p>O primeiro prompt não tem versão listada, porque o resultado dele foi um widget renderizado
 dentro da própria conversa. As fontes que o modelo entregou estão em
-<a href="percurso-reconstruido/fontes-jsx/">fontes-jsx</a>, sem edição, e os sete prompts na
+<a href="https://github.com/mestrepv/snef2027-materiais-complementares/tree/main/percurso-reconstruido/fontes-jsx">fontes-jsx</a>, sem edição, e os sete prompts na
 íntegra estão em
-<a href="percurso-reconstruido/registro-de-pesquisa.md">registro-de-pesquisa.md</a>.</p>
+<a href="https://github.com/mestrepv/snef2027-materiais-complementares/blob/main/percurso-reconstruido/registro-de-pesquisa.md">registro-de-pesquisa.md</a>.</p>
 
 <h2>Como usar</h2>
-<p>O <a href="README.md">README</a> explica a organização das pastas, como cada HTML do percurso
+<p>O <a href="https://github.com/mestrepv/snef2027-materiais-complementares/blob/main/README.md">README</a> explica a organização das pastas, como cada HTML do percurso
 foi gerado a partir do seu JSX e onde conferir no código cada valor citado no artigo.</p>
 
 <footer>
