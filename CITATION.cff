@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+title: >-
+  Materiais complementares: modelagem de conceitos de cinemática em simulações
+  interativas construídas com inteligência artificial generativa
+message: >-
+  Se você usar estes materiais, cite o artigo e este repositório, como pede a
+  licença CC BY 4.0.
+type: software
+authors:
+  - family-names: Santos
+    given-names: Paulo Vicente Moreira dos
+    affiliation: >-
+      Instituto Federal da Bahia, Campus Simões Filho; Programa de
+      Pós-Graduação em Difusão do Conhecimento (IFBA/UFBA/UNEB/SENAI CIMATEC)
+license: CC-BY-4.0
+date-released: '2026-08-18'
+# Preencher a url depois de criar o repositório no GitHub.
+# url: 'https://github.com/USUARIO/REPOSITORIO'
+abstract: >-
+  Três simulações interativas de cinemática especificadas em linguagem natural e
+  construídas com inteligência artificial generativa, sem código escrito pelo
+  professor, e o percurso reconstruído em sete prompts, com as fontes entregues
+  pelo modelo e o registro dos prompts na íntegra.
+keywords:
+  - modelagem computacional
+  - inteligência artificial generativa
+  - ensino de cinemática
+preferred-citation:
+  type: conference-paper
+  title: >-
+    Modelagem de conceitos de cinemática em simulações interativas construídas
+    com inteligência artificial generativa
+  authors:
+    - family-names: Santos
+      given-names: Paulo Vicente Moreira dos
+  # Preencher collection-title, location e páginas depois da publicação dos anais.
+  conference:
+    name: XXVII Simpósio Nacional de Ensino de Física
+  year: 2027

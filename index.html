@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiais complementares — Modelagem de cinemática com IA generativa</title>
+<style>
+  :root {
+    --tinta: #1f2430;
+    --suave: #5b6473;
+    --linha: #dfe3ea;
+    --fundo: #ffffff;
+    --caixa: #f7f8fa;
+    --destaque: #2b5fa8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto; max-width: 46rem; padding: 3rem 1.25rem 5rem;
+    background: var(--fundo); color: var(--tinta);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 .5rem; }
+  h2 { font-size: 1.15rem; margin: 2.5rem 0 .25rem; }
+  p  { margin: .6rem 0; }
+  .sub { color: var(--suave); margin: 0 0 2rem; }
+  a { color: var(--destaque); }
+  ul { list-style: none; padding: 0; margin: 1rem 0 0; }
+  li {
+    border: 1px solid var(--linha); border-radius: 8px;
+    padding: .85rem 1rem; margin-bottom: .6rem; background: var(--caixa);
+  }
+  li a { font-weight: 600; text-decoration: none; }
+  li a:hover { text-decoration: underline; }
+  li span { display: block; color: var(--suave); font-size: .92rem; margin-top: .2rem; }
+  .nota {
+    border-left: 3px solid var(--linha); padding: .2rem 0 .2rem 1rem;
+    color: var(--suave); font-size: .95rem; margin: 1.2rem 0;
+  }
+  footer {
+    margin-top: 3.5rem; padding-top: 1.2rem; border-top: 1px solid var(--linha);
+    color: var(--suave); font-size: .9rem;
+  }
+</style>
+</head>
+<body>
+
+<h1>Modelagem de conceitos de cinemática em simulações interativas construídas com inteligência artificial generativa</h1>
+<p class="sub">Materiais complementares do artigo submetido ao XXVII Simpósio Nacional de Ensino de Física.</p>
+
+<p>Três simulações de cinemática foram especificadas em linguagem natural e construídas com
+inteligência artificial generativa, sem que o professor escrevesse uma linha de código. Estão
+aqui os artefatos, o código e o registro do percurso, para que qualquer pessoa abra, use em
+sala e confira as afirmações do artigo.</p>
+
+<h2>As três simulações</h2>
+<p>Artefatos acabados, descritos na seção 5 do artigo. Abrem direto no navegador.</p>
+<ul>
+  <li>
+    <a href="simulacoes/1-movimento-retilineo.html">1. Movimento retilíneo</a>
+    <span>MRU e MRUV como casos particulares do movimento com aceleração constante. Posição
+    inicial, velocidade inicial e aceleração sob controle do estudante.</span>
+  </li>
+  <li>
+    <a href="simulacoes/2-pista-de-teste.html">2. Pista de teste</a>
+    <span>Os controles deslizantes dão lugar a pedais. Com acelerar, frear e ré, o estudante
+    comanda o carro e vê os gráficos se construírem. Traz o modo Missão, com parada sobre a
+    marca dos 300 m.</span>
+  </li>
+  <li>
+    <a href="simulacoes/3-pista-aceleracao-variavel.html">3. Pista com aceleração variável</a>
+    <span>Duas físicas no mesmo carro, o MRUV ideal e o modo realista, em que a velocidade
+    máxima emerge do equilíbrio entre tração e resistência.</span>
+  </li>
+</ul>
+
+<h2>O percurso reconstruído</h2>
+<p>Sete prompts em linguagem natural, uma conta gratuita e menos de uma hora de trabalho.
+Cada versão abaixo é o resultado de um prompt. Cada página abre com a simulação, e logo abaixo
+dela ficam o prompt que a produziu, na íntegra, e o resumo do que mudou naquela etapa. As
+páginas são encadeadas, então dá para percorrer as seis na ordem e ver o simulador mudar a
+cada prompt.</p>
+
+<p class="nota">Estas seis versões são o registro de um percurso curto. Elas entregam o
+núcleo do simulador, e não o artefato acabado. Os artefatos acabados são os três da seção
+anterior.</p>
+
+<ul>
+  <li><a href="percurso-reconstruido/html/mru_simulacao.html">Prompt 2</a>
+      <span>Primeira versão como componente React.</span></li>
+  <li><a href="percurso-reconstruido/html/mru_simulacao_v2.html">Prompt 3</a>
+      <span>Vetores de velocidade e aceleração sobre o carrinho, e o registro dos prompts passa
+      a ser gravado no cabeçalho do código.</span></li>
+  <li><a href="percurso-reconstruido/html/mru_simulacao_v3.html">Prompt 4</a>
+      <span>A aceleração volta a ser ajustável abaixo do teto de 40 m/s.</span></li>
+  <li><a href="percurso-reconstruido/html/mru_simulacao_v4.html">Prompt 5</a>
+      <span>Controle deslizante contínuo, e a velocidade limite migra para o topo.</span></li>
+  <li><a href="percurso-reconstruido/html/mru_simulacao_v5.html">Prompt 6</a>
+      <span>A escala da aceleração fica fixa entre −5 m/s² e 5 m/s².</span></li>
+  <li><a href="percurso-reconstruido/html/mru_simulacao_v6.html">Prompt 7</a>
+      <span>Layout em três colunas, abas para a×t, v×t e s×t, e um segmento de reta tangente
+      sobre a curva de posição.</span></li>
+</ul>
+
+<p>O primeiro prompt não tem versão listada, porque o resultado dele foi um widget renderizado
+dentro da própria conversa. As fontes que o modelo entregou estão em
+<a href="percurso-reconstruido/fontes-jsx/">fontes-jsx</a>, sem edição, e os sete prompts na
+íntegra estão em
+<a href="percurso-reconstruido/registro-de-pesquisa.md">registro-de-pesquisa.md</a>.</p>
+
+<h2>Como usar</h2>
+<p>O <a href="README.md">README</a> explica a organização das pastas, como cada HTML do percurso
+foi gerado a partir do seu JSX e onde conferir no código cada valor citado no artigo.</p>
+
+<footer>
+Conteúdo sob licença <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons
+Atribuição 4.0 Internacional</a>. O uso é livre, inclusive em sala de aula e para adaptação,
+desde que o artigo e este repositório sejam citados e que as mudanças sejam indicadas.
+</footer>
+
+</body>
+</html>
