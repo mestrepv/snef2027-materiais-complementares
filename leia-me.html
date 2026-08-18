@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiais complementares — leia-me</title>
+<!-- ARQUIVO GERADO a partir de README.md por build/gera-paginas-site.py.
+     Edite o .md, nao este arquivo. -->
+<style>
+  :root { --tinta:#1f2430; --suave:#5b6473; --linha:#dfe3ea; --fundo:#fff;
+          --caixa:#f7f8fa; --destaque:#2b5fa8; }
+  * { box-sizing: border-box; }
+  body { margin:0 auto; max-width:52rem; padding:2rem 1.25rem 5rem;
+         background:var(--fundo); color:var(--tinta);
+         font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  h1 { font-size:1.55rem; line-height:1.25; margin:0 0 1rem; }
+  h2 { font-size:1.2rem; margin:2.4rem 0 .5rem; padding-top:.9rem;
+       border-top:1px solid var(--linha); }
+  h3 { font-size:1.02rem; margin:1.8rem 0 .4rem; }
+  p, li { margin:.55rem 0; }
+  a { color:var(--destaque); }
+  code { font:.88em ui-monospace,Menlo,Consolas,monospace; background:var(--caixa);
+         padding:.12em .35em; border-radius:4px; }
+  pre { background:var(--caixa); border:1px solid var(--linha); border-radius:8px;
+        padding:1rem; overflow-x:auto; }
+  pre code { background:none; padding:0; font-size:.83rem; line-height:1.5; }
+  table { border-collapse:collapse; width:100%; margin:1rem 0; font-size:.93rem;
+          display:block; overflow-x:auto; }
+  th, td { border:1px solid var(--linha); padding:.5rem .7rem; text-align:left;
+           vertical-align:top; }
+  th { background:var(--caixa); }
+  blockquote { margin:1rem 0; padding:.2rem 0 .2rem 1rem;
+               border-left:3px solid var(--linha); color:var(--suave); }
+  hr { border:0; border-top:1px solid var(--linha); margin:2rem 0; }
+  .voltar { display:inline-block; margin:0 0 1.6rem; font-size:.92rem;
+            text-decoration:none; }
+  .voltar:hover { text-decoration:underline; }
+  .gerado { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--linha);
+            color:var(--suave); font-size:.86rem; }
+</style>
+</head>
+<body>
+<a class="voltar" href="index.html">← materiais complementares</a>
+<h1>Materiais complementares</h1>
+<p>Artefatos que acompanham o artigo <strong>Modelagem de conceitos de cinemática em simulações
+interativas construídas com inteligência artificial generativa</strong>, submetido ao XXVII
+Simpósio Nacional de Ensino de Física.</p>
+<p>Paulo Vicente Moreira dos Santos<br />
+Instituto Federal da Bahia, Campus Simões Filho<br />
+Programa de Pós-Graduação em Difusão do Conhecimento, PPGDC (IFBA/UFBA/UNEB/SENAI CIMATEC)</p>
+<p>O artigo relata o primeiro ciclo de uma pesquisa baseada em design em que três simulações
+de cinemática foram especificadas em linguagem natural e construídas com inteligência
+artificial generativa, sem que o professor escrevesse uma linha de código. Este repositório
+reúne o que foi produzido, para que qualquer pessoa possa abrir os artefatos, ler o código
+e conferir as afirmações do texto.</p>
+<h2>O que está aqui</h2>
+<pre><code>index.html                       página de entrada, com links para tudo
+simulacoes/                      os três artefatos descritos na seção 5
+percurso-reconstruido/
+  registro-de-pesquisa.md        os sete prompts na íntegra e o resultado de cada etapa
+  fontes-jsx/                    o que o modelo entregou, sem edição
+  html/                          os mesmos componentes, executáveis no navegador
+vendor/                          React, ReactDOM e Tailwind, usados pela pasta html/
+LICENSE                          Creative Commons Atribuição 4.0 Internacional
+CITATION.cff                     dados de citação lidos pelo GitHub
+</code></pre>
+<p>Abrir <code>index.html</code> é o caminho mais curto para ver tudo. Publicada, ela fica em
+https://mestrepv.github.io/snef2027-materiais-complementares/, que é o endereço a divulgar.</p>
+<h2>As três simulações</h2>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th>O que faz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>simulacoes/1-movimento-retilineo.html</code></td>
+<td>MRU e MRUV como casos particulares do movimento com aceleração constante. Posição inicial, velocidade inicial e aceleração ficam sob controle por meio de controles deslizantes.</td>
+</tr>
+<tr>
+<td><code>simulacoes/2-pista-de-teste.html</code></td>
+<td>Os controles deslizantes dão lugar a pedais. Com acelerar, frear e ré, o estudante comanda o carro e vê os gráficos se construírem. Traz o modo Missão, em que é preciso parar sobre a marca dos 300 m.</td>
+</tr>
+<tr>
+<td><code>simulacoes/3-pista-aceleracao-variavel.html</code></td>
+<td>Duas físicas no mesmo carro, o MRUV ideal e o modo realista, em que a aceleração varia com a velocidade e com o tempo e a velocidade máxima emerge do equilíbrio entre tração e resistência.</td>
+</tr>
+</tbody>
+</table>
+<p>Basta abrir cada arquivo no navegador. Os dois primeiros carregam a biblioteca KaTeX de um
+CDN e os três usam uma fonte do Google Fonts, então convém estar com a internet ligada na
+primeira abertura. A física de todos eles roda localmente, sem rede.</p>
+<p>Os arquivos estão exatamente como foram publicados, porque são o objeto de estudo do artigo.
+Nenhuma correção foi aplicada aqui.</p>
+<h2>O percurso reconstruído</h2>
+<p>A seção 6 do artigo relata uma reconstrução do percurso, feita com uma conta gratuita e menos
+de uma hora de trabalho, em sete prompts escritos em linguagem natural. O modelo utilizado foi
+o Claude Sonnet 5, da Anthropic, pela interface de chat do claude.ai, com a ferramenta de
+geração de artefatos de código habilitada.</p>
+<p>A partir do terceiro prompt, a ferramenta passou a gravar no cabeçalho do código o modelo
+utilizado, a sequência de prompts na íntegra e o resultado de cada etapa. Esse cabeçalho está
+transcrito em <code>percurso-reconstruido/registro-de-pesquisa.md</code> e é a fonte para quem quiser
+acompanhar o raciocínio prompt a prompt.</p>
+<p><strong>O que estas seis versões são.</strong> Elas registram um percurso de menos de uma hora e entregam
+o núcleo do simulador, com a física correta e os controles funcionando. Elas não são o artefato
+acabado, e chegar ao acabamento exigiria mais horas de trabalho. Quem procura os artefatos
+prontos para levar à sala de aula deve abrir a pasta <code>simulacoes/</code>. Quem quer ver como o núcleo
+aparece prompt a prompt está no lugar certo aqui. A aparência destas versões é a que o modelo
+entregou, e ela foi preservada de propósito, porque é o objeto de estudo do artigo.</p>
+<table>
+<thead>
+<tr>
+<th>Fonte</th>
+<th>Etapa</th>
+<th>O que mudou</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>mru_simulacao.jsx</code></td>
+<td>prompt 2</td>
+<td>Primeira versão como componente React.</td>
+</tr>
+<tr>
+<td><code>mru_simulacao_v2.jsx</code></td>
+<td>prompt 3</td>
+<td>Vetores de velocidade e aceleração sobre o carrinho, e o registro dos prompts passa a ser gravado no cabeçalho.</td>
+</tr>
+<tr>
+<td><code>mru_simulacao_v3.jsx</code></td>
+<td>prompt 4</td>
+<td>A aceleração volta a ser ajustável abaixo do teto de 40 m/s, para tornar visível o comportamento quando velocidade e aceleração têm o mesmo sentido e sentidos diferentes.</td>
+</tr>
+<tr>
+<td><code>mru_simulacao_v4.jsx</code></td>
+<td>prompt 5</td>
+<td>Controle deslizante contínuo, e a velocidade limite migra para o topo da área de simulação.</td>
+</tr>
+<tr>
+<td><code>mru_simulacao_v5.jsx</code></td>
+<td>prompt 6</td>
+<td>A escala da aceleração fica fixa entre −5 m/s² e 5 m/s².</td>
+</tr>
+<tr>
+<td><code>mru_simulacao_v6.jsx</code></td>
+<td>prompt 7</td>
+<td>Layout em três colunas, abas para os gráficos a×t, v×t e s×t, e um segmento de reta tangente sobre a curva de posição.</td>
+</tr>
+</tbody>
+</table>
+<p>O primeiro prompt não tem arquivo correspondente, porque o resultado dele foi um widget em
+HTML e Canvas puro, renderizado dentro da própria conversa.</p>
+<p>Cada página de <code>html/</code> abre com a simulação. Logo abaixo dela vêm os botões de etapa anterior
+e próxima etapa, e depois, recolhidos, o <strong>prompt que a produziu, na íntegra</strong>, e o resumo do
+que mudou naquela etapa. Os dois textos são transcrições do cabeçalho de registro que a
+ferramenta gravou no próprio código, e não paráfrases. A etapa do prompt 4 traz ainda o adendo
+em que o autor registra, a posteriori, por que o teto ficou em 40 m/s. As páginas são
+encadeadas, então dá para percorrer as seis etapas na ordem e ver o simulador mudar a cada
+prompt.</p>
+<h3>Por que existem duas pastas</h3>
+<p>Os arquivos de <code>fontes-jsx/</code> são as fontes de registro. Eles estão <strong>exatamente como o modelo
+os entregou</strong>, com os nomes originais, e é a eles que o artigo se refere. Um componente React
+solto não abre no navegador, então cada um foi embrulhado num HTML equivalente em <code>html/</code>.</p>
+<p>O que foi feito para gerar cada HTML, e nada além disso:</p>
+<ol>
+<li>a linha <code>import React, { ... } from &quot;react&quot;</code> virou uma desestruturação do React global;</li>
+<li><code>export default function</code> virou <code>function</code>;</li>
+<li>o JSX foi transpilado com o Babel 7, preset <code>react</code>, fora do navegador.</li>
+</ol>
+<p>A lógica das simulações não foi tocada. A transformação está descrita também no comentário no
+topo de cada arquivo gerado.</p>
+<p>React, ReactDOM e Tailwind ficam em <code>vendor/</code>, compartilhados pelas seis versões. Assim cada
+HTML tem entre 12 e 30 KB e continua legível para quem quiser conferir o código, em vez de
+esconder o componente atrás de meio megabyte de biblioteca minificada. Os arquivos abrem com
+dois cliques, sem servidor e sem rede, desde que a pasta <code>vendor/</code> continue ao lado deles, que
+é o caso ao clonar o repositório ou baixar o zip.</p>
+<p>Para conferir que um HTML corresponde à sua fonte, basta repetir os três passos acima sobre
+o <code>.jsx</code> e comparar.</p>
+<h2>Verificação</h2>
+<p>Os valores citados no artigo podem ser conferidos diretamente no código:</p>
+<table>
+<thead>
+<tr>
+<th>Afirmação do artigo</th>
+<th>Onde conferir</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Teto de 40 m/s, equivalente a 144 km/h</td>
+<td><code>VMAX_KMH</code> em <code>1-movimento-retilineo.html</code> e <code>V_MAX</code> nos demais</td>
+</tr>
+<tr>
+<td>Freio de 5 m/s² sempre contrário ao movimento</td>
+<td><code>A_BRAKE</code> e o sinal em <code>2-pista-de-teste.html</code></td>
+</tr>
+<tr>
+<td>Atrito residual de 0,4 m/s²</td>
+<td><code>A_DRAG</code></td>
+</tr>
+<tr>
+<td>Missão a 300 m com tolerância de 1 m</td>
+<td><code>target</code> e <code>tolerance</code></td>
+</tr>
+<tr>
+<td>Constante de 0,35 s no atraso do motor</td>
+<td><code>TAU_ENG</code> em <code>3-pista-aceleracao-variavel.html</code></td>
+</tr>
+<tr>
+<td>Velocidade máxima em torno de 139 km/h emergindo da física</td>
+<td><code>A_TRACTION</code>, <code>V_CORNER</code>, <code>A_DRAG</code> e <code>K_AERO</code></td>
+</tr>
+<tr>
+<td>773 linhas ao final dos sete prompts</td>
+<td><code>wc -l fontes-jsx/mru_simulacao_v6.jsx</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Licença</h2>
+<p>Todo o conteúdo deste repositório está sob a licença <strong>Creative Commons Atribuição 4.0
+Internacional (CC BY 4.0)</strong>. O texto legal completo está em <code>LICENSE</code> e também em
+https://creativecommons.org/licenses/by/4.0/legalcode.pt</p>
+<p>O uso é livre. Você pode copiar, redistribuir, adaptar e transformar estes materiais, para
+qualquer finalidade, inclusive comercial, em sala de aula ou fora dela. A licença pede uma
+coisa em troca: <strong>citar o artigo e este repositório</strong>, indicar se houve mudanças e não sugerir
+que o autor endossa o seu uso.</p>
+<p>Adaptações são bem-vindas. Se você mudar o modelo, o teto de velocidade ou a interface para
+atender à sua turma, diga que mudou, porque as decisões de modelagem são o assunto do artigo
+e um leitor precisa saber qual versão está vendo.</p>
+<h2>Como citar</h2>
+<p>Cite as duas coisas, o artigo e o repositório.</p>
+<p><strong>O artigo, em ABNT:</strong></p>
+<pre><code>SANTOS, Paulo Vicente Moreira dos. Modelagem de conceitos de cinemática em simulações
+interativas construídas com inteligência artificial generativa. In: SIMPÓSIO NACIONAL DE
+ENSINO DE FÍSICA, 27., 2027, [cidade]. Anais [...]. [local]: [editora], 2027. p. [páginas].
+</code></pre>
+<p><strong>O repositório:</strong></p>
+<pre><code>SANTOS, Paulo Vicente Moreira dos. Materiais complementares: modelagem de conceitos de
+cinemática em simulações interativas construídas com inteligência artificial generativa.
+2026. Disponível em: https://mestrepv.github.io/snef2027-materiais-complementares/. Acesso em: [data].
+</code></pre>
+<p>Os campos entre colchetes são preenchidos depois do aceite e da publicação dos anais.
+O arquivo <code>CITATION.cff</code> traz os mesmos dados em formato legível por gerenciadores de
+referência, e precisa da mesma atualização.</p>
+
+<p class="gerado">Página gerada a partir de <code>README.md</code>, que continua sendo a fonte e é o que o GitHub renderiza na página do repositório.</p>
+</body>
+</html>

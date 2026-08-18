@@ -4,8 +4,8 @@ Artefatos que acompanham o artigo **Modelagem de conceitos de cinemática em sim
 interativas construídas com inteligência artificial generativa**, submetido ao XXVII
 Simpósio Nacional de Ensino de Física.
 
-Paulo Vicente Moreira dos Santos
-Instituto Federal da Bahia, Campus Simões Filho
+Paulo Vicente Moreira dos Santos  
+Instituto Federal da Bahia, Campus Simões Filho  
 Programa de Pós-Graduação em Difusão do Conhecimento, PPGDC (IFBA/UFBA/UNEB/SENAI CIMATEC)
 
 O artigo relata o primeiro ciclo de uma pesquisa baseada em design em que três simulações
